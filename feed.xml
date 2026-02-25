@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+<title>LinkedIn Posts</title>
+<link>https://mpxsocialmedia.github.io/linkedin-rss-feed/</link>
+<description>Latest LinkedIn Posts</description>
+  <item>
+    <title><![CDATA[Test Post]]></title>
+    <description><![CDATA[This is a test]]></description>
+    <link>https://linkedin.com</link>
+    <pubDate>Wed, 25 Feb 2026 00:00:00 GMT</pubDate>
+  </item>
+</channel>
+</rss>

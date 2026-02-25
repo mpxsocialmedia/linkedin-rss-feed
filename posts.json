@@ -1,3 +1,10 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "title": "Test Post",
+      "description": "This is a test",
+      "link": "https://linkedin.com",
+      "date": "2026-02-25"
+    }
+  ]
 }
